@@ -1,0 +1,22 @@
+[
+  {
+    "id": "progress",
+    "title": "Antes de avançar a campanha",
+    "body": "Verifique atividades com prazo conhecido, confirme fontes e faça um backup. Um catálogo vazio não comprova ausência de conteúdo perdível."
+  },
+  {
+    "id": "radar",
+    "title": "Radar e planejamento",
+    "body": "Marque sua posição no mapa, escolha o raio e use o radar. As distâncias são cartográficas; a rota é uma aproximação em linha reta."
+  },
+  {
+    "id": "backup",
+    "title": "Backup no iPhone",
+    "body": "Exporte o JSON em Mais e guarde no aplicativo Arquivos. Para migrar, importe esse arquivo no novo dispositivo."
+  },
+  {
+    "id": "spoiler",
+    "title": "Proteção contra spoilers",
+    "body": "O modo estrito oculta pontos sem capítulo inicial conhecido. Desativá-lo pode revelar nomes futuros; descrições exigem confirmação individual."
+  }
+]
